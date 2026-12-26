@@ -1,0 +1,91 @@
+{
+  "claim_type": "partial_result",
+  "file_count": 21,
+  "files": {
+    ".gitignore": {
+      "bytes": 54,
+      "sha256": "b6e7078c74e522b631879391b24436d6d0529252e30fd2615ca126ba5022e340"
+    },
+    "LICENSE": {
+      "bytes": 231,
+      "sha256": "f6bed5eef52611560a63fe3088d1a2851ac872d4bfbab416907a9f847a7b132b"
+    },
+    "README.md": {
+      "bytes": 5794,
+      "sha256": "167cf286c8fe0aaa589822c6392f0f18410cc50923260b23ee1b7f23523ea383"
+    },
+    "check_output.txt": {
+      "bytes": 575,
+      "sha256": "47d19a004ea11ab568f86fd3e1c0b886bf451c33c6220433fbb0bad3023e16c3"
+    },
+    "data/mc_verification_summary.json": {
+      "bytes": 8633,
+      "sha256": "bc0ce71998ecb5cb6fb73ea544c2f3de6a5f124341646458bdd99ff25a6b9d30"
+    },
+    "data/theorem_1_multipole_vectors.json": {
+      "bytes": 6249,
+      "sha256": "2be1c35e85670d6051251c1347b163979fbcf6b81a827d4c3a439fedfec956d4"
+    },
+    "data/theorem_2_look_elsewhere_gkf.json": {
+      "bytes": 12057,
+      "sha256": "63bee109a89a89585ee3420bb49662317cd4a79f67a6de5eda0798dc00ab3490"
+    },
+    "data/theorem_3_isw_rees_sciama_lensing.json": {
+      "bytes": 6507,
+      "sha256": "6fdce14dd42b8d70ac228942ecd698fd0638baba7824687a9ab6eb7db7b0a2b8"
+    },
+    "data/theorem_4_polarization_fluke_snr.json": {
+      "bytes": 7843,
+      "sha256": "73622df9ea2476674e3f2c9ed2358b335d0d6779a4d2ec9146f7216aabbb41c4"
+    },
+    "data/theorem_5_literature_audit.json": {
+      "bytes": 10677,
+      "sha256": "4b4158ab9cde2715551338483eae6c0bbd28f5995a26a002fce15acc96d868b9"
+    },
+    "log.md": {
+      "bytes": 5405,
+      "sha256": "35a9eb58c4791515e04644ed9b2f29804f4ea305b08d3eaeb7f9ff3389984eca"
+    },
+    "proof.md": {
+      "bytes": 33766,
+      "sha256": "b204bb190dfe59740e76a4c063171d0e7e237ecb8bcdee59189564e01e16c8af"
+    },
+    "scripts/audit_literature.py": {
+      "bytes": 11716,
+      "sha256": "fcb6ed88267f9e7fa41c890e44c3fdacf007d518df39f84ec59db8cdea5ce65b"
+    },
+    "scripts/check_all.py": {
+      "bytes": 15643,
+      "sha256": "4f5e9cea48128bd7b89962cb5f926a8c985716e63606cebac06057091608a717"
+    },
+    "scripts/prove_theorem_1.py": {
+      "bytes": 17922,
+      "sha256": "0179e2ddd55cea1a7f7098f2f8e7ec54d7e40f92156d0936d01e2e3cd43ab27a"
+    },
+    "scripts/prove_theorem_2.py": {
+      "bytes": 15842,
+      "sha256": "3a5f5fa1a1bbf6eed17c6de99314d141dea6a3ebc4167a8f48aaa1dc7259793d"
+    },
+    "scripts/prove_theorem_3.py": {
+      "bytes": 22245,
+      "sha256": "c08bfbaa61d7df7cac4e70dde3f4cba12d3b2603bf1e187457c5ba49100454af"
+    },
+    "scripts/prove_theorem_4.py": {
+      "bytes": 8517,
+      "sha256": "928e9979a0187aaac6ccbeb3982b1202309552c2aa13545127049aad32637acc"
+    },
+    "scripts/run_pc125_mc.py": {
+      "bytes": 27031,
+      "sha256": "0327e99f86ec3fb7decb9a1cd430096b7333f91b8b83d88506fd6bcecb30510b"
+    },
+    "trace/events.jsonl": {
+      "bytes": 3067,
+      "sha256": "3c2c93655a610c54239093bfa9f775c7dbb28a129397e2d82a3935a5d302a4b1"
+    },
+    "verify.sh": {
+      "bytes": 264,
+      "sha256": "7b349c93bc9aa2b9fd06b58c398b53ddedca459ce36dc4b13133cc4798b3f9e9"
+    }
+  },
+  "problem": "PC-000125"
+}

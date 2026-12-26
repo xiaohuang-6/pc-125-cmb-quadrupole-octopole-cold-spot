@@ -1,0 +1,502 @@
+{
+  "filter_mismatch_exact_compensated_void": {
+    "gauss_at_equal_scale_exact": "sqrt(2)/2",
+    "gauss_at_equal_scale_val": "0.707107",
+    "gauss_max_rho_exact": "3*sqrt(6)/8",
+    "gauss_max_rho_val": "0.918559",
+    "gauss_optimal_alpha": 3,
+    "gauss_rho_formula": "2*sqrt(2)*alpha^(3/2)/(1+alpha)^2, alpha = R^2/R_g^2",
+    "numerical_profiles_Rs5deg": {
+      "compensated_void_Rs5": {
+        "gauss": {
+          "best_R_deg": 3.0,
+          "best_rho": "0.91753",
+          "rho_at_R5deg": "0.70711",
+          "snr_ratio_vs_best_filter": "0.91753"
+        },
+        "smhw": {
+          "best_R_deg": 5.0,
+          "best_rho": "1.00000",
+          "rho_at_R5deg": "1.00000",
+          "snr_ratio_vs_best_filter": "1.00000"
+        },
+        "tophat": {
+          "best_R_deg": 5.0,
+          "best_rho": "0.85776",
+          "rho_at_R5deg": "0.85776",
+          "snr_ratio_vs_best_filter": "0.85776"
+        }
+      },
+      "cosmic_texture_Rs5": {
+        "gauss": {
+          "best_R_deg": 4.75,
+          "best_rho": "0.99728",
+          "rho_at_R5deg": "0.99610",
+          "snr_ratio_vs_best_filter": "1.00000"
+        },
+        "smhw": {
+          "best_R_deg": 8.5,
+          "best_rho": "0.91102",
+          "rho_at_R5deg": "0.73729",
+          "snr_ratio_vs_best_filter": "0.91350"
+        },
+        "tophat": {
+          "best_R_deg": 7.75,
+          "best_rho": "0.88735",
+          "rho_at_R5deg": "0.80064",
+          "snr_ratio_vs_best_filter": "0.88977"
+        }
+      },
+      "gaussian_dip_Rs5": {
+        "gauss": {
+          "best_R_deg": 5.0,
+          "best_rho": "1.00000",
+          "rho_at_R5deg": "1.00000",
+          "snr_ratio_vs_best_filter": "1.00000"
+        },
+        "smhw": {
+          "best_R_deg": 8.75,
+          "best_rho": "0.91849",
+          "rho_at_R5deg": "0.70711",
+          "snr_ratio_vs_best_filter": "0.91849"
+        },
+        "tophat": {
+          "best_R_deg": 8.0,
+          "best_rho": "0.90245",
+          "rho_at_R5deg": "0.78839",
+          "snr_ratio_vs_best_filter": "0.90245"
+        }
+      }
+    },
+    "tophat_at_R2R_exact": "2*sqrt(2)*exp(-2)",
+    "tophat_at_R2R_val": "0.382786",
+    "tophat_max_rho_exact": "sqrt(2)*exp(-1/2)",
+    "tophat_max_rho_val": "0.857764",
+    "tophat_optimal_u": "1/2",
+    "tophat_rho_formula": "2*sqrt(u)*exp(-u), u = R_d^2/(2*R^2)"
+  },
+  "fisher_and_brown_combination": {
+    "brown_kost_mcdermott_k4": [
+      {
+        "f_eff_df": "8.0000",
+        "p_combined_brown": "2.717e-04",
+        "rho_pairwise": 0.0,
+        "scale_c": "1.0000"
+      },
+      {
+        "f_eff_df": "6.3996",
+        "p_combined_brown": "8.857e-04",
+        "rho_pairwise": 0.1,
+        "scale_c": "1.2501"
+      },
+      {
+        "f_eff_df": "5.2948",
+        "p_combined_brown": "2.021e-03",
+        "rho_pairwise": 0.2,
+        "scale_c": "1.5109"
+      },
+      {
+        "f_eff_df": "4.4877",
+        "p_combined_brown": "3.717e-03",
+        "rho_pairwise": 0.3,
+        "scale_c": "1.7826"
+      },
+      {
+        "f_eff_df": "3.3909",
+        "p_combined_brown": "8.595e-03",
+        "rho_pairwise": 0.5,
+        "scale_c": "2.3593"
+      }
+    ],
+    "dOC04_plus_ColdSpot_X": "29.3820",
+    "dOC04_plus_ColdSpot_p": "2.717e-04",
+    "dOC04_three_tests_X": "20.1716",
+    "dOC04_three_tests_p": "2.581e-03"
+  },
+  "gkf_spherical_formula": {
+    "L2_over_2pi_32_exact": "sqrt(2/pi)",
+    "filters_lmax40": {
+      "gauss_R5deg": {
+        "rows": [
+          {
+            "E_chi_fsky_0p78": "0.459956",
+            "E_chi_fullsky": "0.589687",
+            "nu": 3.0
+          },
+          {
+            "E_chi_fsky_0p78": "0.105545",
+            "E_chi_fullsky": "0.135314",
+            "nu": 3.5
+          },
+          {
+            "E_chi_fsky_0p78": "0.018484",
+            "E_chi_fullsky": "0.023697",
+            "nu": 4.0
+          },
+          {
+            "E_chi_fsky_0p78": "0.002482",
+            "E_chi_fullsky": "0.003182",
+            "nu": 4.5
+          },
+          {
+            "E_chi_fsky_0p78": "0.001033",
+            "E_chi_fullsky": "0.001324",
+            "nu": 4.7
+          },
+          {
+            "E_chi_fsky_0p78": "0.000256",
+            "E_chi_fullsky": "0.000329",
+            "nu": 5.0
+          }
+        ],
+        "sigma1_over_sigma0_sq": "22.0746"
+      },
+      "smhw_R4deg": {
+        "rows": [
+          {
+            "E_chi_fsky_0p78": "4.398220",
+            "E_chi_fullsky": "5.638744",
+            "nu": 3.0
+          },
+          {
+            "E_chi_fsky_0p78": "1.010284",
+            "E_chi_fullsky": "1.295235",
+            "nu": 3.5
+          },
+          {
+            "E_chi_fsky_0p78": "0.177051",
+            "E_chi_fullsky": "0.226988",
+            "nu": 4.0
+          },
+          {
+            "E_chi_fsky_0p78": "0.023788",
+            "E_chi_fullsky": "0.030497",
+            "nu": 4.5
+          },
+          {
+            "E_chi_fsky_0p78": "0.009901",
+            "E_chi_fullsky": "0.012694",
+            "nu": 4.7
+          },
+          {
+            "E_chi_fsky_0p78": "0.002458",
+            "E_chi_fullsky": "0.003152",
+            "nu": 5.0
+          }
+        ],
+        "sigma1_over_sigma0_sq": "211.9524"
+      },
+      "smhw_R5deg": {
+        "rows": [
+          {
+            "E_chi_fsky_0p78": "2.820259",
+            "E_chi_fullsky": "3.615716",
+            "nu": 3.0
+          },
+          {
+            "E_chi_fsky_0p78": "0.647778",
+            "E_chi_fullsky": "0.830485",
+            "nu": 3.5
+          },
+          {
+            "E_chi_fsky_0p78": "0.113517",
+            "E_chi_fullsky": "0.145535",
+            "nu": 4.0
+          },
+          {
+            "E_chi_fsky_0p78": "0.015251",
+            "E_chi_fullsky": "0.019553",
+            "nu": 4.5
+          },
+          {
+            "E_chi_fsky_0p78": "0.006348",
+            "E_chi_fullsky": "0.008138",
+            "nu": 4.7
+          },
+          {
+            "E_chi_fsky_0p78": "0.001576",
+            "E_chi_fullsky": "0.002021",
+            "nu": 5.0
+          }
+        ],
+        "sigma1_over_sigma0_sq": "135.8732"
+      },
+      "tophat_R5deg": {
+        "rows": [
+          {
+            "E_chi_fsky_0p78": "1.140531",
+            "E_chi_fullsky": "1.462220",
+            "nu": 3.0
+          },
+          {
+            "E_chi_fsky_0p78": "0.261894",
+            "E_chi_fullsky": "0.335761",
+            "nu": 3.5
+          },
+          {
+            "E_chi_fsky_0p78": "0.045886",
+            "E_chi_fullsky": "0.058828",
+            "nu": 4.0
+          },
+          {
+            "E_chi_fsky_0p78": "0.006164",
+            "E_chi_fullsky": "0.007903",
+            "nu": 4.5
+          },
+          {
+            "E_chi_fsky_0p78": "0.002565",
+            "E_chi_fullsky": "0.003289",
+            "nu": 4.7
+          },
+          {
+            "E_chi_fsky_0p78": "0.000637",
+            "E_chi_fullsky": "0.000817",
+            "nu": 5.0
+          }
+        ],
+        "sigma1_over_sigma0_sq": "54.8876"
+      }
+    },
+    "formula": "E[chi(A_nu)] = erfc(nu/sqrt(2)) + f_sky * sqrt(2/pi) * (sigma_1^2/sigma_0^2) * nu * exp(-nu^2/2)"
+  },
+  "look_elsewhere_sidak": [
+    {
+      "M_eff_for_p_global_0p01": "1.00",
+      "M_eff_for_p_global_0p05": "5.10",
+      "benchmark": "Cold_Spot_SMHW_Planck15",
+      "p_global_M10": "0.095618",
+      "p_global_M100": "0.633968",
+      "p_local": "1e-2"
+    },
+    {
+      "M_eff_for_p_global_0p01": "1.25",
+      "M_eff_for_p_global_0p05": "6.39",
+      "benchmark": "QO_alignment_LB26_SMICA",
+      "p_global_M10": "0.077181",
+      "p_global_M100": "0.552114",
+      "p_local": "8e-3"
+    },
+    {
+      "M_eff_for_p_global_0p01": "5.02",
+      "M_eff_for_p_global_0p05": "25.62",
+      "benchmark": "QO_alignment_Copi15_PR1",
+      "p_global_M10": "0.019821",
+      "p_global_M100": "0.181433",
+      "p_local": "2e-3"
+    },
+    {
+      "M_eff_for_p_global_0p01": "6.01",
+      "M_eff_for_p_global_0p05": "30.69",
+      "benchmark": "QO_alignment_PR4_SEVEM_Jung24",
+      "p_global_M10": "0.016575",
+      "p_global_M100": "0.153919",
+      "p_local": "1.67e-3"
+    },
+    {
+      "M_eff_for_p_global_0p01": "241.01",
+      "M_eff_for_p_global_0p05": "1230.03",
+      "benchmark": "Low_C2_plus_planar_O_plus_align_dOC04",
+      "p_global_M10": "0.000417",
+      "p_global_M100": "0.004161",
+      "p_local": "4.17e-5"
+    },
+    {
+      "M_eff_for_p_global_0p01": "335011.19",
+      "M_eff_for_p_global_0p05": "1709776.45",
+      "benchmark": "Four_anomaly_joint_JCS23_uncorr",
+      "p_global_M10": "0.000000",
+      "p_global_M100": "0.000003",
+      "p_local": "3e-8"
+    }
+  ],
+  "mc_cross_check": {
+    "gauss_R5deg": {
+      "euler_gkf_exact": [
+        4.8128,
+        1.9471,
+        0.5897,
+        0.1353,
+        0.0237,
+        0.0032
+      ],
+      "euler_mc": [
+        4.053,
+        1.4252,
+        0.3837,
+        0.0772,
+        0.0103,
+        0.0015
+      ],
+      "max_median_mc": 2.7879,
+      "max_q99_mc": 4.0067,
+      "n_maps": 4000,
+      "nus": [
+        2.0,
+        2.5,
+        3.0,
+        3.5,
+        4.0,
+        4.5
+      ],
+      "p_global_max_mc": [
+        0.9912,
+        0.7712,
+        0.3167,
+        0.0725,
+        0.0103,
+        0.0015
+      ]
+    },
+    "smhw_R4deg": {
+      "euler_gkf_exact": [
+        45.8196,
+        18.5882,
+        5.6387,
+        1.2952,
+        0.227,
+        0.0305
+      ],
+      "euler_mc": [
+        41.891,
+        15.8395,
+        4.3678,
+        0.8875,
+        0.1467,
+        0.0135
+      ],
+      "max_median_mc": 3.5739,
+      "max_q99_mc": 4.5508,
+      "n_maps": 4000,
+      "nus": [
+        2.0,
+        2.5,
+        3.0,
+        3.5,
+        4.0,
+        4.5
+      ],
+      "p_global_max_mc": [
+        1.0,
+        1.0,
+        0.9898,
+        0.5938,
+        0.1375,
+        0.0132
+      ]
+    },
+    "smhw_R5deg": {
+      "euler_gkf_exact": [
+        29.3892,
+        11.9206,
+        3.6157,
+        0.8305,
+        0.1455,
+        0.0196
+      ],
+      "euler_mc": [
+        27.1777,
+        10.3142,
+        2.8798,
+        0.6038,
+        0.0953,
+        0.0107
+      ],
+      "max_median_mc": 3.4638,
+      "max_q99_mc": 4.506,
+      "n_maps": 4000,
+      "nus": [
+        2.0,
+        2.5,
+        3.0,
+        3.5,
+        4.0,
+        4.5
+      ],
+      "p_global_max_mc": [
+        1.0,
+        1.0,
+        0.9483,
+        0.4567,
+        0.0915,
+        0.0107
+      ]
+    },
+    "tophat_R5deg": {
+      "euler_gkf_exact": [
+        11.8992,
+        4.8228,
+        1.4622,
+        0.3358,
+        0.0588,
+        0.0079
+      ],
+      "euler_mc": [
+        10.4125,
+        3.7235,
+        0.98,
+        0.1913,
+        0.0315,
+        0.0053
+      ],
+      "max_median_mc": 3.0919,
+      "max_q99_mc": 4.2923,
+      "n_maps": 4000,
+      "nus": [
+        2.0,
+        2.5,
+        3.0,
+        3.5,
+        4.0,
+        4.5
+      ],
+      "p_global_max_mc": [
+        1.0,
+        0.9725,
+        0.6015,
+        0.1665,
+        0.0305,
+        0.005
+      ]
+    }
+  },
+  "mc_cross_check_present": true,
+  "problem": "PC-000125",
+  "smhw_exact_certificates": {
+    "admissibility_integral_exact": "0",
+    "max_arb90_err_ub": "1.138e-52",
+    "normalization_formula": "R*sqrt(1 + R^2/2 + R^4/4)",
+    "scales": [
+      {
+        "N_R": "0.03491722",
+        "R_deg": 2.0,
+        "R_rad": "0.03490659",
+        "norm_err_ub": "3.131e-53"
+      },
+      {
+        "N_R": "0.06989839",
+        "R_deg": 4.0,
+        "R_rad": "0.06981317",
+        "norm_err_ub": "3.886e-53"
+      },
+      {
+        "N_R": "0.08743308",
+        "R_deg": 5.0,
+        "R_rad": "0.08726646",
+        "norm_err_ub": "4.505e-53"
+      },
+      {
+        "N_R": "0.14031181",
+        "R_deg": 8.0,
+        "R_rad": "0.13962634",
+        "norm_err_ub": "7.701e-53"
+      },
+      {
+        "N_R": "0.17587714",
+        "R_deg": 10.0,
+        "R_rad": "0.17453293",
+        "norm_err_ub": "1.138e-52"
+      }
+    ]
+  },
+  "theorem": "Theorem 2: Exact SMHW normalization, Adler-Taylor spherical GKF, filter-mismatch SNR theorem, and look-elsewhere / Fisher-Brown trial bounds"
+}

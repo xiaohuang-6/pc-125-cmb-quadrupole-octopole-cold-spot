@@ -1,0 +1,250 @@
+{
+  "cold_spot_fluke_rejection_table": [
+    {
+      "D_KL_nats": "1.1250",
+      "P_detect_3sig_given_fluke": "0.066807",
+      "P_reject_fluke_3sig_given_H1": "0.066807",
+      "P_reject_fluke_99CL_given_H1": "0.204303",
+      "base_SNR": "1.5",
+      "case": "Planck_degraded_SNR1p5",
+      "chernoff_error_ub": "0.754840",
+      "effective_SNR": "1.5000",
+      "f_sec": 1.0
+    },
+    {
+      "D_KL_nats": "2.0000",
+      "P_detect_3sig_given_fluke": "0.158655",
+      "P_reject_fluke_3sig_given_H1": "0.158655",
+      "P_reject_fluke_99CL_given_H1": "0.372081",
+      "base_SNR": "2.0",
+      "case": "PartialSky_SNR2p0",
+      "chernoff_error_ub": "0.606531",
+      "effective_SNR": "2.0000",
+      "f_sec": 1.0
+    },
+    {
+      "D_KL_nats": "4.5000",
+      "P_detect_3sig_given_fluke": "0.500000",
+      "P_reject_fluke_3sig_given_H1": "0.500000",
+      "P_reject_fluke_99CL_given_H1": "0.749734",
+      "base_SNR": "3.0",
+      "case": "Threshold_SNR3p0",
+      "chernoff_error_ub": "0.324652",
+      "effective_SNR": "3.0000",
+      "f_sec": 1.0
+    },
+    {
+      "D_KL_nats": "8.4050",
+      "P_detect_3sig_given_fluke": "0.864334",
+      "P_reject_fluke_3sig_given_H1": "0.864334",
+      "P_reject_fluke_99CL_given_H1": "0.961940",
+      "base_SNR": "4.10",
+      "case": "LiteBIRD_Peak4_SNR4p10",
+      "chernoff_error_ub": "0.122303",
+      "effective_SNR": "4.1000",
+      "f_sec": 1.0
+    },
+    {
+      "D_KL_nats": "11.3288",
+      "P_detect_3sig_given_fluke": "0.960796",
+      "P_reject_fluke_3sig_given_H1": "0.960796",
+      "P_reject_fluke_99CL_given_H1": "0.992526",
+      "base_SNR": "4.76",
+      "case": "LiteBIRD_Peak5_CS_SNR4p76",
+      "chernoff_error_ub": "0.058883",
+      "effective_SNR": "4.7600",
+      "f_sec": 1.0
+    },
+    {
+      "D_KL_nats": "7.2504",
+      "P_detect_3sig_given_fluke": "0.790455",
+      "P_reject_fluke_3sig_given_H1": "0.790455",
+      "P_reject_fluke_99CL_given_H1": "0.930784",
+      "base_SNR": "4.76",
+      "case": "LiteBIRD_Peak5_CS_fsec0p80",
+      "chernoff_error_ub": "0.163228",
+      "effective_SNR": "3.8080",
+      "f_sec": 0.8
+    },
+    {
+      "D_KL_nats": "2.8322",
+      "P_detect_3sig_given_fluke": "0.267629",
+      "P_reject_fluke_3sig_given_H1": "0.267629",
+      "P_reject_fluke_99CL_given_H1": "0.521394",
+      "base_SNR": "4.76",
+      "case": "LiteBIRD_Peak5_CS_fsec0p50",
+      "chernoff_error_ub": "0.492604",
+      "effective_SNR": "2.3800",
+      "f_sec": 0.5
+    }
+  ],
+  "exact_neyman_pearson_formulas": {
+    "KL_divergence": "SNR^2 / 2",
+    "expected_SNR_sq": "f_sec^2 * r_l^2 / (1 - r_l^2 + N_l^{EE}/C_l^{EE})",
+    "normal_3sig_one_sided_p": "1.349898e-03",
+    "normal_3sig_two_sided_p": "2.699796e-03",
+    "z_99_one_sided": "2.3263478740408411"
+  },
+  "lb26_I_l_2_antiderivative_cert": {
+    "max_mp85_quad_vs_ftc_err": "8.249e-83",
+    "sympy_exact_zero_all": true,
+    "verified_multipoles": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ]
+  },
+  "mc_cross_check": {
+    "cold_spot_fluke_np": {
+      "snr_2.0": {
+        "P_detect_3sig_given_fluke_exact": 0.15865525393145707,
+        "P_detect_3sig_given_fluke_mc": 0.158015,
+        "P_reject_fluke_99CL_given_H1_exact": 0.3720805854354945,
+        "P_reject_fluke_99CL_given_H1_mc": 0.37304,
+        "false_alarm_3sig_exact": 0.0013498980316300957,
+        "sigma_A": 0.5
+      },
+      "snr_3.0": {
+        "P_detect_3sig_given_fluke_exact": 0.5,
+        "P_detect_3sig_given_fluke_mc": 0.499785,
+        "P_reject_fluke_99CL_given_H1_exact": 0.7497337474667971,
+        "P_reject_fluke_99CL_given_H1_mc": 0.750065,
+        "false_alarm_3sig_exact": 0.0013498980316300957,
+        "sigma_A": 0.3333333333333333
+      },
+      "snr_4.1": {
+        "P_detect_3sig_given_fluke_exact": 0.8643339390536172,
+        "P_detect_3sig_given_fluke_mc": 0.864305,
+        "P_reject_fluke_99CL_given_H1_exact": 0.9619396450809639,
+        "P_reject_fluke_99CL_given_H1_mc": 0.961635,
+        "false_alarm_3sig_exact": 0.0013498980316300957,
+        "sigma_A": 0.24390243902439027
+      },
+      "snr_4.76": {
+        "P_detect_3sig_given_fluke_exact": 0.9607960967125173,
+        "P_detect_3sig_given_fluke_mc": 0.961005,
+        "P_reject_fluke_99CL_given_H1_exact": 0.9925263235476361,
+        "P_reject_fluke_99CL_given_H1_mc": 0.99246,
+        "false_alarm_3sig_exact": 0.0013498980316300957,
+        "sigma_A": 0.21008403361344538
+      }
+    },
+    "quad_TE_alignment": {
+      "q2_0.25": {
+        "mean_dot_T2_E2": 0.5566059426219532,
+        "median_dot_T2_E2": 0.5866759432382951,
+        "p_dot_gt_0p9": 0.14442,
+        "p_dot_gt_0p988": 0.01839,
+        "r2_eff_exact": 0.39321789261228735,
+        "r2_lcdm": 0.65
+      },
+      "q2_1.0": {
+        "mean_dot_T2_E2": 0.6655996305699562,
+        "median_dot_T2_E2": 0.7516525104507912,
+        "p_dot_gt_0p9": 0.26881,
+        "p_dot_gt_0p988": 0.0416,
+        "r2_eff_exact": 0.65,
+        "r2_lcdm": 0.65
+      }
+    },
+    "wall_s": 1.01
+  },
+  "mc_cross_check_present": true,
+  "problem": "PC-000125",
+  "quadrupole_low_q2_collapse": {
+    "formula": "r_{2,eff} = sqrt(q_2)*r_2 / sqrt(q_2*r_2^2 + (1 - r_2^2) + N_2^{EE}/C_2^{EE})",
+    "rows": [
+      {
+        "aligned_E_variance_frac": "0.30250",
+        "q2_obs_over_lcdm": 1.0,
+        "r2_eff_CV_limit": "0.55000",
+        "r2_lcdm": 0.55,
+        "uncorr_E_variance_frac": "0.69750"
+      },
+      {
+        "aligned_E_variance_frac": "0.13179",
+        "q2_obs_over_lcdm": 0.35,
+        "r2_eff_CV_limit": "0.36303",
+        "r2_lcdm": 0.55,
+        "uncorr_E_variance_frac": "0.86821"
+      },
+      {
+        "aligned_E_variance_frac": "0.09782",
+        "q2_obs_over_lcdm": 0.25,
+        "r2_eff_CV_limit": "0.31276",
+        "r2_lcdm": 0.55,
+        "uncorr_E_variance_frac": "0.90218"
+      },
+      {
+        "aligned_E_variance_frac": "0.06867",
+        "q2_obs_over_lcdm": 0.17,
+        "r2_eff_CV_limit": "0.26204",
+        "r2_lcdm": 0.55,
+        "uncorr_E_variance_frac": "0.93133"
+      },
+      {
+        "aligned_E_variance_frac": "0.42250",
+        "q2_obs_over_lcdm": 1.0,
+        "r2_eff_CV_limit": "0.65000",
+        "r2_lcdm": 0.65,
+        "uncorr_E_variance_frac": "0.57750"
+      },
+      {
+        "aligned_E_variance_frac": "0.20386",
+        "q2_obs_over_lcdm": 0.35,
+        "r2_eff_CV_limit": "0.45151",
+        "r2_lcdm": 0.65,
+        "uncorr_E_variance_frac": "0.79614"
+      },
+      {
+        "aligned_E_variance_frac": "0.15462",
+        "q2_obs_over_lcdm": 0.25,
+        "r2_eff_CV_limit": "0.39322",
+        "r2_lcdm": 0.65,
+        "uncorr_E_variance_frac": "0.84538"
+      },
+      {
+        "aligned_E_variance_frac": "0.11061",
+        "q2_obs_over_lcdm": 0.17,
+        "r2_eff_CV_limit": "0.33259",
+        "r2_lcdm": 0.65,
+        "uncorr_E_variance_frac": "0.88939"
+      },
+      {
+        "aligned_E_variance_frac": "0.56250",
+        "q2_obs_over_lcdm": 1.0,
+        "r2_eff_CV_limit": "0.75000",
+        "r2_lcdm": 0.75,
+        "uncorr_E_variance_frac": "0.43750"
+      },
+      {
+        "aligned_E_variance_frac": "0.31034",
+        "q2_obs_over_lcdm": 0.35,
+        "r2_eff_CV_limit": "0.55709",
+        "r2_lcdm": 0.75,
+        "uncorr_E_variance_frac": "0.68966"
+      },
+      {
+        "aligned_E_variance_frac": "0.24324",
+        "q2_obs_over_lcdm": 0.25,
+        "r2_eff_CV_limit": "0.49320",
+        "r2_lcdm": 0.75,
+        "uncorr_E_variance_frac": "0.75676"
+      },
+      {
+        "aligned_E_variance_frac": "0.17937",
+        "q2_obs_over_lcdm": 0.17,
+        "r2_eff_CV_limit": "0.42352",
+        "r2_lcdm": 0.75,
+        "uncorr_E_variance_frac": "0.82063"
+      }
+    ]
+  },
+  "theorem": "Theorem 4: Exact conditional E|T polarization discriminant, Neyman-Pearson / KL fluke-rejection power, low-q_2 alignment collapse, and Q_{r0} antiderivative certificate"
+}

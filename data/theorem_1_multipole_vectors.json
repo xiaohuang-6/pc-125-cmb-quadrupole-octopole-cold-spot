@@ -1,0 +1,244 @@
+{
+  "kinetic_doppler_quadrupole": {
+    "C2_DQ_coeff_exact": "16*pi/225",
+    "D2_DQ_coeff_exact": "16/75",
+    "Q_nu_formula": "(x/2)*coth(x/2)",
+    "T0_K": "2.72548",
+    "beta": "1.23357e-3",
+    "effective_map_Qeff": [
+      {
+        "D2_DQ_uK2": "3.6694",
+        "Q_eff": 1.0,
+        "amp_uK": "4.1473",
+        "frac_of_Planck_R1_D2_299": "0.01227",
+        "frac_of_WMAP9_D2_151": "0.02430"
+      },
+      {
+        "D2_DQ_uK2": "10.6047",
+        "Q_eff": 1.7,
+        "amp_uK": "7.0505",
+        "frac_of_Planck_R1_D2_299": "0.03547",
+        "frac_of_WMAP9_D2_151": "0.07023"
+      },
+      {
+        "D2_DQ_uK2": "14.6778",
+        "Q_eff": 2.0,
+        "amp_uK": "8.2947",
+        "frac_of_Planck_R1_D2_299": "0.04909",
+        "frac_of_WMAP9_D2_151": "0.09720"
+      },
+      {
+        "D2_DQ_uK2": "22.9340",
+        "Q_eff": 2.5,
+        "amp_uK": "10.3684",
+        "frac_of_Planck_R1_D2_299": "0.07670",
+        "frac_of_WMAP9_D2_151": "0.15188"
+      }
+    ],
+    "planck_frequencies": [
+      {
+        "D2_DQ_uK2": "3.6694",
+        "Q_nu": "1.000000",
+        "nu_GHz": 0,
+        "quad_amp_beta2_Q_T0_uK": "4.1473",
+        "x_hnu_over_kT0": "0.000000"
+      },
+      {
+        "D2_DQ_uK2": "3.8413",
+        "Q_nu": "1.023148",
+        "nu_GHz": 30,
+        "quad_amp_beta2_Q_T0_uK": "4.2434",
+        "x_hnu_over_kT0": "0.528264"
+      },
+      {
+        "D2_DQ_uK2": "4.0419",
+        "Q_nu": "1.049531",
+        "nu_GHz": 44,
+        "quad_amp_beta2_Q_T0_uK": "4.3528",
+        "x_hnu_over_kT0": "0.774787"
+      },
+      {
+        "D2_DQ_uK2": "4.6319",
+        "Q_nu": "1.123517",
+        "nu_GHz": 70,
+        "quad_amp_beta2_Q_T0_uK": "4.6596",
+        "x_hnu_over_kT0": "1.232616"
+      },
+      {
+        "D2_DQ_uK2": "5.6964",
+        "Q_nu": "1.245953",
+        "nu_GHz": 100,
+        "quad_amp_beta2_Q_T0_uK": "5.1674",
+        "x_hnu_over_kT0": "1.760880"
+      },
+      {
+        "D2_DQ_uK2": "8.0356",
+        "Q_nu": "1.479825",
+        "nu_GHz": 143,
+        "quad_amp_beta2_Q_T0_uK": "6.1373",
+        "x_hnu_over_kT0": "2.518058"
+      },
+      {
+        "D2_DQ_uK2": "14.6209",
+        "Q_nu": "1.996125",
+        "nu_GHz": 217,
+        "quad_amp_beta2_Q_T0_uK": "8.2786",
+        "x_hnu_over_kT0": "3.821109"
+      },
+      {
+        "D2_DQ_uK2": "35.7288",
+        "Q_nu": "3.120394",
+        "nu_GHz": 353,
+        "quad_amp_beta2_Q_T0_uK": "12.9414",
+        "x_hnu_over_kT0": "6.215906"
+      },
+      {
+        "D2_DQ_uK2": "84.5105",
+        "Q_nu": "4.799050",
+        "nu_GHz": 545,
+        "quad_amp_beta2_Q_T0_uK": "19.9033",
+        "x_hnu_over_kT0": "9.596796"
+      },
+      {
+        "D2_DQ_uK2": "208.9111",
+        "Q_nu": "7.545375",
+        "nu_GHz": 857,
+        "quad_amp_beta2_Q_T0_uK": "31.2933",
+        "x_hnu_over_kT0": "15.090741"
+      }
+    ]
+  },
+  "mc_cross_check": {
+    "L3_max_mc": "8.999860",
+    "L3_min_mc": "4.043564",
+    "S2_ent_mean": "0.820452",
+    "S3_ent_mean": "0.879938",
+    "S_O_quantiles_50_90_95_99": [
+      0.69645,
+      0.80483,
+      0.82878,
+      0.85379
+    ],
+    "S_QO_quantiles_50_90_95_99_995_998_999": [
+      0.45269,
+      0.63349,
+      0.68618,
+      0.76792,
+      0.79167,
+      0.81569,
+      0.82647
+    ],
+    "S_QO_unit_quantiles_50_90_95_99_995_998_999": [
+      0.48881,
+      0.69787,
+      0.77383,
+      0.90862,
+      0.94104,
+      0.96236,
+      0.97604
+    ],
+    "bijection_max_L2_err": "3.997e-15",
+    "bijection_max_e2_err": "7.772e-16",
+    "corr_L2_L3": "0.000547",
+    "corr_L2_dot23": "-0.003892",
+    "corr_L3_dot23": "0.000697",
+    "dot23_p_14p8deg_mc": "0.032904",
+    "dot23_p_9deg_mc": "0.012216",
+    "n_mv_valid": 20000,
+    "n_pairs_pt": 250000,
+    "n_quad_goe": 4000000,
+    "quad_L2_mean_mc": "3.79995624",
+    "quad_chi2_gof_20bins": "19.666",
+    "quad_max_cdf_err": "5.491e-04",
+    "quad_x_mean_mc": "0.33983020"
+  },
+  "mc_cross_check_present": true,
+  "power_tensor_and_octopole_extrema": {
+    "checks": {
+      "l=2": {
+        "casimir_exact": 6,
+        "dim": 5,
+        "isotropic_avg_diag_over_Cl": "1/3",
+        "trace_normalized_by_Cl": 1
+      },
+      "l=3": {
+        "casimir_exact": 12,
+        "dim": 7,
+        "isotropic_avg_diag_over_Cl": "1/3",
+        "trace_normalized_by_Cl": 1
+      }
+    },
+    "l3_isotropic_tetrahedral_L3": 4,
+    "l3_max_L3_upper_bound": 9,
+    "l3_planar_m3_evals": [
+      "3/2",
+      "3/2",
+      "9"
+    ],
+    "l3_tetrahedral_xyz_evals": [
+      "4",
+      "4",
+      "4"
+    ],
+    "l3_zonal_m0_evals": [
+      "0",
+      "6",
+      "6"
+    ]
+  },
+  "problem": "PC-000125",
+  "quadrupole_exact_law": {
+    "E_L2_sympy": "19/5",
+    "E_L2_val": "3.8",
+    "E_x2_sympy": "15 - 27*log(3)/2",
+    "E_x2_val": "0.16873410298051916616",
+    "E_x_sympy": "9 - 5*sqrt(3)",
+    "E_x_val": "0.33974596215561353236",
+    "L2_bijection": "12/(3 + x^2)",
+    "L2_range": [
+      3,
+      4
+    ],
+    "Var_L2_val": "0.045714285714285714286",
+    "Var_x_val": "0.053306784179475583634",
+    "arb90_pdf_match_ub": "6.411e-90",
+    "arb90_quadrature_ub": "4.286e-84",
+    "cdf_formula": "x*(9 - x^2)/(3 + x^2)^(3/2)",
+    "pdf_at_0_exact": "sqrt(3)",
+    "pdf_at_1_exact": "0",
+    "pdf_formula": "27*(1 - x^2)/(3 + x^2)^(5/2)"
+  },
+  "theorem": "Theorem 1: Exact Maxwell multipole vectors, GOE_3-traceless quadrupole null law, angular-momentum dispersion bijection, and kinetic Doppler quadrupole",
+  "uniform_alignment_benchmarks": [
+    {
+      "cos_theta_23": "0.999945",
+      "exact_uniform_p_value": "0.000055",
+      "reference": "WMAP7_PT_Samal_Aluri25",
+      "theta_23_deg": 0.6
+    },
+    {
+      "cos_theta_23": "0.999421",
+      "exact_uniform_p_value": "0.000579",
+      "reference": "WMAP5_PT_Aluri25",
+      "theta_23_deg": 1.95
+    },
+    {
+      "cos_theta_23": "0.987688",
+      "exact_uniform_p_value": "0.012312",
+      "reference": "Planck_SMICA_inpainted_LB26",
+      "theta_23_deg": 9.0
+    },
+    {
+      "cos_theta_23": "0.984989",
+      "exact_uniform_p_value": "0.015011",
+      "reference": "WMAP1_PT_RalstonJain04",
+      "theta_23_deg": 9.94
+    },
+    {
+      "cos_theta_23": "0.966823",
+      "exact_uniform_p_value": "0.033177",
+      "reference": "Planck_PR4_Commander_PT_Aluri25",
+      "theta_23_deg": 14.8
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+PC-125 VERIFICATION PASSED
+TAMPER_TESTS_REJECTED=20/20
+PYC_COUNT=0
+LEAK_HITS=0
+SUMMARY_JSON={"claim_type": "partial_result", "leak_hits": 0, "problem": "PC-000125", "pyc_count": 0, "t1_E_L2": "19/5", "t1_pdf_ub": "6.411e-90", "t1_quad_ub": "4.286e-84", "t2_jcs23_Mcrit": "1709776.45", "t2_th_2R": "0.382786", "t2_th_max": "0.857764", "t3_nad14_ISW_uK": "-20.089", "t3_nad14_RS_over_ISW": "0.0392", "t3_sat_nu_sig": "20.84", "t4_I2_err": "8.249e-83", "t4_p5_rej99": "0.992526", "t4_q2_0p25_var": "0.15462", "t5_catches": 7, "t5_sources": 24, "tamper_tests_rejected": "20/20"}

@@ -1,0 +1,227 @@
+{
+  "background_arb80": {
+    "D_plus_today": "0.787812602185596777",
+    "H0_chi_sls": "3.13229742389875261",
+    "H0_tau0": "3.24018274125296267",
+    "f_growth_today": "0.527103202354558003",
+    "max_growth_ode_res": "6.235e-37",
+    "max_tau_hyp_rel_err": "1.703e-81",
+    "tau_checks": [
+      {
+        "H0_tau": "3.24018274125296267",
+        "rel_err": "1.301e-81",
+        "z": 0.0
+      },
+      {
+        "H0_tau": "3.09562220868891614",
+        "rel_err": "1.362e-81",
+        "z": 0.15
+      },
+      {
+        "H0_tau": "3.03196409860071264",
+        "rel_err": "0.0",
+        "z": 0.22
+      },
+      {
+        "H0_tau": "2.47550332884032252",
+        "rel_err": "1.703e-81",
+        "z": 1.0
+      },
+      {
+        "H0_tau": "0.10788531735421006",
+        "rel_err": "0.0",
+        "z": 1090.0
+      }
+    ]
+  },
+  "bbks_void_rarity_table": [
+    {
+      "delta_0": -0.25,
+      "delta_bar_lt_r0": "-0.0920",
+      "expected_in_z_lt_0p5": "1.215e+02",
+      "nu_sigma": "1.61",
+      "r0_Mpch": 100.0,
+      "sigma_r0_z": "0.05703",
+      "single_cell_tail_p": "5.342e-02",
+      "z_V": 0.155
+    },
+    {
+      "delta_0": -0.25,
+      "delta_bar_lt_r0": "-0.0920",
+      "expected_in_z_lt_0p5": "1.269e+00",
+      "nu_sigma": "2.90",
+      "r0_Mpch": 150.0,
+      "sigma_r0_z": "0.03174",
+      "single_cell_tail_p": "1.882e-03",
+      "z_V": 0.155
+    },
+    {
+      "delta_0": -0.25,
+      "delta_bar_lt_r0": "-0.0920",
+      "expected_in_z_lt_0p5": "2.287e-03",
+      "nu_sigma": "4.33",
+      "r0_Mpch": 195.0,
+      "sigma_r0_z": "0.02124",
+      "single_cell_tail_p": "7.452e-06",
+      "z_V": 0.155
+    },
+    {
+      "delta_0": -0.3,
+      "delta_bar_lt_r0": "-0.1104",
+      "expected_in_z_lt_0p5": "3.896e-08",
+      "nu_sigma": "6.27",
+      "r0_Mpch": 220.0,
+      "sigma_r0_z": "0.01761",
+      "single_cell_tail_p": "1.823e-10",
+      "z_V": 0.15
+    },
+    {
+      "delta_0": -0.5,
+      "delta_bar_lt_r0": "-0.1839",
+      "expected_in_z_lt_0p5": "6.248e-95",
+      "nu_sigma": "20.84",
+      "r0_Mpch": 335.0,
+      "sigma_r0_z": "0.00883",
+      "single_cell_tail_p": "1.032e-96",
+      "z_V": 0.155
+    },
+    {
+      "delta_0": -0.5,
+      "delta_bar_lt_r0": "-0.1839",
+      "expected_in_z_lt_0p5": "3.738e-128",
+      "nu_sigma": "24.22",
+      "r0_Mpch": 350.0,
+      "sigma_r0_z": "0.00759",
+      "single_cell_tail_p": "7.044e-130",
+      "z_V": 0.3
+    }
+  ],
+  "compensated_void_theorem": {
+    "kappa_over_ISW_delta0_indep_rel": "0.000e+00",
+    "line_of_sight_gaussian_integral": "sqrt(2*pi)*r_V",
+    "mass_enclosed_exact": "0",
+    "owusu23_eq33_upsilon0_verified": true
+  },
+  "cosmic_texture_certificates": {
+    "C0_and_C1_match_at_theta_star": true,
+    "Theta_inner_exact": "sqrt(2)*epsilon*(-theta_T + sqrt(4*theta**2 + theta_T**2))/2",
+    "alpha_C0_and_C1_match_at_theta_star": true,
+    "alpha_max_arcsec_DLS_DS_1_upper_bound": "19.45",
+    "note": "Actual cosmological D_LS/D_S < 1 reduces peak deflection below ~6 arcsec (matching arXiv:2505.08761).",
+    "theta_star_over_theta_T": "sqrt(3)/2"
+  },
+  "cosmology": {
+    "Omega_L": "0.685",
+    "Omega_m": "0.315",
+    "T0_uK": "2.72548e6",
+    "h": "0.674",
+    "n_s": "0.965",
+    "sigma_8": "0.811"
+  },
+  "problem": "PC-000125",
+  "supervoid_isw_rs_lensing_table": [
+    {
+      "RS_over_ISW": "0.0392",
+      "dT_ISW_thin_uK": "-20.075",
+      "dT_ISW_uK": "-20.089",
+      "dT_RS_uK": "-0.788",
+      "dT_total_uK": "-20.877",
+      "delta_0": -0.25,
+      "delta_bar_lt_r0": "-0.0920",
+      "frac_of_ColdSpot_150uK": "0.1392",
+      "kappa_0": "-0.001372",
+      "kappa_over_dT_ISW_over_T0": "186.11",
+      "model": "Finelli14_Nadathur14_r0_195",
+      "r0_Mpch_eq_deltadef": 195.0,
+      "rV_Mpch": 137.88582233137674,
+      "rV_gauss_Mpch": 137.89,
+      "z_V": 0.155
+    },
+    {
+      "RS_over_ISW": "0.0305",
+      "dT_ISW_thin_uK": "-17.445",
+      "dT_ISW_uK": "-17.447",
+      "dT_RS_uK": "-0.533",
+      "dT_total_uK": "-17.980",
+      "delta_0": -0.2,
+      "delta_bar_lt_r0": "-0.0736",
+      "frac_of_ColdSpot_150uK": "0.1199",
+      "kappa_0": "-0.001090",
+      "kappa_over_dT_ISW_over_T0": "170.32",
+      "model": "DES22_Eridanus_shallow_r0_200",
+      "r0_Mpch_eq_deltadef": 200.0,
+      "rV_Mpch": 141.42135623730948,
+      "rV_gauss_Mpch": 141.42,
+      "z_V": 0.15
+    },
+    {
+      "RS_over_ISW": "0.0458",
+      "dT_ISW_thin_uK": "-34.829",
+      "dT_ISW_uK": "-34.776",
+      "dT_RS_uK": "-1.594",
+      "dT_total_uK": "-36.369",
+      "delta_0": -0.3,
+      "delta_bar_lt_r0": "-0.1104",
+      "frac_of_ColdSpot_150uK": "0.2425",
+      "kappa_0": "-0.001798",
+      "kappa_over_dT_ISW_over_T0": "140.90",
+      "model": "DES22_Eridanus_deep_r0_220",
+      "r0_Mpch_eq_deltadef": 220.0,
+      "rV_Mpch": 155.56349186104043,
+      "rV_gauss_Mpch": 155.56,
+      "z_V": 0.15
+    },
+    {
+      "RS_over_ISW": "0.0531",
+      "dT_ISW_thin_uK": "-26.408",
+      "dT_ISW_uK": "-26.460",
+      "dT_RS_uK": "-1.405",
+      "dT_total_uK": "-27.865",
+      "delta_0": -0.25,
+      "delta_bar_lt_r0": "-0.0920",
+      "frac_of_ColdSpot_150uK": "0.1858",
+      "kappa_0": "-0.002161",
+      "kappa_over_dT_ISW_over_T0": "222.60",
+      "model": "Eridanus_r0_220_z0p22",
+      "r0_Mpch_eq_deltadef": 220.0,
+      "rV_Mpch": 155.56349186104043,
+      "rV_gauss_Mpch": 155.56,
+      "z_V": 0.22
+    },
+    {
+      "RS_over_ISW": "0.0805",
+      "dT_ISW_thin_uK": "-203.572",
+      "dT_ISW_uK": "-196.714",
+      "dT_RS_uK": "-15.826",
+      "dT_total_uK": "-212.539",
+      "delta_0": -0.5,
+      "delta_bar_lt_r0": "-0.1839",
+      "frac_of_ColdSpot_150uK": "1.4169",
+      "kappa_0": "-0.004660",
+      "kappa_over_dT_ISW_over_T0": "64.57",
+      "model": "ColdSpot_saturating_z0p155",
+      "r0_Mpch_eq_deltadef": 335.0,
+      "rV_Mpch": 236.8807716974934,
+      "rV_gauss_Mpch": 236.88,
+      "z_V": 0.155
+    },
+    {
+      "RS_over_ISW": "0.1410",
+      "dT_ISW_thin_uK": "-191.053",
+      "dT_ISW_uK": "-192.017",
+      "dT_RS_uK": "-27.067",
+      "dT_total_uK": "-219.084",
+      "delta_0": -0.5,
+      "delta_bar_lt_r0": "-0.1839",
+      "frac_of_ColdSpot_150uK": "1.4606",
+      "kappa_0": "-0.009151",
+      "kappa_over_dT_ISW_over_T0": "129.88",
+      "model": "ColdSpot_saturating_z0p30",
+      "r0_Mpch_eq_deltadef": 350.0,
+      "rV_Mpch": 247.48737341529161,
+      "rV_gauss_Mpch": 247.49,
+      "z_V": 0.3
+    }
+  ],
+  "theorem": "Theorem 3: Exact flat-LCDM linear ISW, 2nd-order Rees-Sciama, void rarity, lensing-to-ISW ratio, and cosmic texture profile"
+}
